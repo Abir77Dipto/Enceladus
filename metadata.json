@@ -1,0 +1,6 @@
+{
+  "name": "Enceladus — Fine Leather Goods",
+  "description": "Enceladus luxury leather bags, duffles, backpacks, briefcases, belts, and small leather goods crafted with full-grain hides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
